@@ -14,8 +14,8 @@ modèle local…) peut utiliser le musée comme un vrai visiteur, en langage nat
 
 | | |
 |---|---|
-| Site | `https://VOTRE-APP.onrender.com` |
-| Endpoint MCP | `https://VOTRE-APP.onrender.com/mcp` |
+| Site | `https://musee-des-reussites.onrender.com` |
+| Endpoint MCP | `https://musee-des-reussites.onrender.com/mcp` |
 | En-tête d'authentification | `Authorization: Bearer nuitdelinfo-2026` |
 | Modération (`/admin`) | mot de passe : `jury-2026` |
 | Vidéo de démo (3 min) | `LIEN-VIDEO` |
@@ -23,7 +23,7 @@ modèle local…) peut utiliser le musée comme un vrai visiteur, en langage nat
 > Le serveur gratuit s'endort après 15 min d'inactivité : la première requête peut prendre ~30 s.
 
 ```bash
-claude mcp add --transport http musee https://VOTRE-APP.onrender.com/mcp --header "Authorization: Bearer nuitdelinfo-2026"
+claude mcp add --transport http musee https://musee-des-reussites.onrender.com/mcp --header "Authorization: Bearer nuitdelinfo-2026"
 ```
 
 ## ✨ Fonctionnalités du site
